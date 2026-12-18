@@ -129,6 +129,7 @@ The mark alone, on an `ink-900` rounded square, is the favicon (inline SVG data 
 
 - No lorem ipsum, invented numbers, fake testimonials or client logos.
 - Missing facts go in as visible placeholders, e.g. `[PHONE]`.
+- Only promise quality steps that are actually done. ValantiData is one person: no "second-person review" or "team" claims unless that becomes true.
 - The company is not incorporated yet: write "ValantiData", never "ValantiData Ltd", and no registration number, until it is registered.
 - State Mantas's experience accurately: 14+ years as a measurement scientist and lab quality professional, and ISO/IEC 17025 accreditation work as a separate point. No PhD title.
 - Main services: packaging register reporting (EPR / GPAIS) first, CBAM reporting with supplier emissions second. Scope 3 and VSME only as a one-line "also on request". Add a service card only once it has a real client.
