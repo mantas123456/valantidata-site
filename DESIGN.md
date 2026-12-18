@@ -131,7 +131,8 @@ The mark alone, on an `ink-900` rounded square, is the favicon (inline SVG data 
 - Missing facts go in as visible placeholders, e.g. `[PHONE]`.
 - The company is not incorporated yet: write "ValantiData", never "ValantiData Ltd", and no registration number, until it is registered.
 - State Mantas's experience accurately: 14+ years as a measurement scientist and lab quality professional, and ISO/IEC 17025 accreditation work as a separate point. No PhD title.
-- Services in scope: CBAM, packaging registers (EPR / GPAIS), Scope 3 supplier emissions, VSME/CSRD data.
+- Main services: packaging register reporting (EPR / GPAIS) first, CBAM reporting with supplier emissions second. Scope 3 and VSME only as a one-line "also on request". Add a service card only once it has a real client.
+- CBAM: annual declarations (first due 30 Sept 2027 for 2026 imports); never write "quarterly reports", which ended with the transitional period.
 
 ## 11. Tech
 
