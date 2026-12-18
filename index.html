@@ -195,6 +195,24 @@ h1{text-wrap:balance}
 <a href="mailto:info@valantidata.com" style="background: #3FC1A0; color: #0F1E1A; padding: 16px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; text-align: center">info@valantidata.com</a>
 <span style="color: #C9D6D1; text-align: center">Żebbuġ, Malta</span>
 </div>
+<div style="flex: 1 1 100%; background: #16302A; border: 1px solid #24443B; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 22px">Book a free 30-minute call</h3>
+<div id="cal-box" style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9D6D1">Pick a time that suits you. The calendar is provided by Calendly, which may set its own cookies once you open it (<a href="privacy.html" style="color: #3FC1A0">privacy</a>).</p>
+<button type="button" id="cal-load" style="background: #3FC1A0; color: #0F1E1A; border: 0; padding: 14px 24px; border-radius: 8px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer">Show available times</button>
+</div>
+</div>
+<script>
+document.getElementById('cal-load').addEventListener('click',function(){
+  var box=document.getElementById('cal-box');
+  var f=document.createElement('iframe');
+  f.src='https://calendly.com/mantas-valantidata/30min?hide_gdpr_banner=1&background_color=ffffff&text_color=12201c&primary_color=0b6b58';
+  f.title='Book a free 30-minute call';
+  f.loading='lazy';
+  f.style.cssText='width:100%;height:720px;border:0;border-radius:12px;background:#fff';
+  box.replaceWith(f);
+});
+</script>
 </div>
 </section>
 
