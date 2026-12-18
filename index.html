@@ -22,6 +22,9 @@ body{margin:0;background:#F5F6F3}
 html{scroll-behavior:smooth}
 a{color:#0B6B58}a:hover{color:#08503F}
 h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+.nav-link:hover{color:#F5F6F3!important}
+@media (max-width:760px){.nav-link{display:none}}
+h1{text-wrap:balance}
 @media (max-width:600px){h1{font-size:38px!important}h2{font-size:30px!important}}
 </style>
 </head>
@@ -34,12 +37,13 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif}
 <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 6 L11.5 23" fill="none" stroke="#F5F6F3" stroke-width="4" stroke-linecap="round"></path><path d="M11.5 23 L25 4" fill="none" stroke="#3FC1A0" stroke-width="4" stroke-linecap="round"></path></svg>
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">ValantiData</span>
 </a>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
-<a href="#services" style="color: #C9D6D1; text-decoration: none">Services</a>
-<a href="#guides" style="color: #C9D6D1; text-decoration: none">Guides</a>
-<a href="#how" style="color: #C9D6D1; text-decoration: none">How it works</a>
-<a href="#about" style="color: #C9D6D1; text-decoration: none">About</a>
-<a href="#contact" style="color: #0F1E1A; background: #3FC1A0; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600">Book a call</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; align-items: center">
+<a class="nav-link" href="#services" style="color: #C9D6D1; text-decoration: none">Services</a>
+<a class="nav-link" href="#how" style="color: #C9D6D1; text-decoration: none">How it works</a>
+<a class="nav-link" href="#about" style="color: #C9D6D1; text-decoration: none">About</a>
+<a class="nav-link" href="#guides" style="color: #C9D6D1; text-decoration: none">Guides</a>
+<a class="nav-link" href="#faq" style="color: #C9D6D1; text-decoration: none">FAQ</a>
+<a href="mailto:info@valantidata.com?subject=Free%2030-min%20call&amp;body=Hello%20Mantas%2C%0A%0AI%20would%20like%20to%20book%20a%20free%2030-minute%20call.%0A%0ACompany%3A%0AWhat%20we%20import%2C%20sell%20or%20package%3A%0AA%20few%20times%20that%20suit%20me%3A%0A" style="color: #0F1E1A; background: #3FC1A0; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600">Book a call</a>
 </nav>
 </div>
 </header>
@@ -47,11 +51,11 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif}
 <section id="top" style="background: #0F1E1A; color: #F5F6F3">
 <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 104px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 520px; min-width: 0">
-<p style="margin: 0 0 16px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #3FC1A0; font-weight: 600">Environmental compliance data · Malta &amp; EU</p>
+<p style="margin: 0 0 16px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #3FC1A0; font-weight: 600">Environmental compliance data · Malta · Lithuania · EU</p>
 <h1 style="margin: 0 0 24px; font-size: 56px; line-height: 1.08; font-weight: 700">Compliance reports built on lab-grade data.</h1>
 <p style="margin: 0 0 36px; font-size: 19px; line-height: 1.6; color: #C9D6D1; max-width: 560px">ValantiData helps EU SMEs collect, check and report the numbers behind packaging registers and CBAM — with every figure traceable to its source.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#contact" style="background: #3FC1A0; color: #0F1E1A; padding: 14px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 16px">Book a free 30-min call</a>
+<a href="mailto:info@valantidata.com?subject=Free%2030-min%20call&amp;body=Hello%20Mantas%2C%0A%0AI%20would%20like%20to%20book%20a%20free%2030-minute%20call.%0A%0ACompany%3A%0AWhat%20we%20import%2C%20sell%20or%20package%3A%0AA%20few%20times%20that%20suit%20me%3A%0A" style="background: #3FC1A0; color: #0F1E1A; padding: 14px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 16px">Book a free 30-min call</a>
 <a href="#services" style="border: 1px solid #3A4D47; color: #F5F6F3; padding: 14px 24px; border-radius: 8px; text-decoration: none; font-weight: 500; font-size: 16px">See services</a>
 </div>
 </div>
@@ -101,24 +105,7 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif}
 <p style="margin: 28px 0 0; font-size: 15px; line-height: 1.6; color: #44544F">Also on request: Scope 3 supplier-emissions inventories and VSME sustainability data packs.</p>
 </section>
 
-<section id="guides" style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 88px">
-<h2 style="margin: 0 0 12px; font-size: 40px; line-height: 1.15">Free guides</h2>
-<p style="margin: 0 0 36px; font-size: 18px; line-height: 1.6; color: #44544F; max-width: 680px">Open handbooks written by ValantiData's founder. Every rule links to its official source and shows the date it was last checked.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
-<a href="https://mantas123456.github.io/gpais-handbook/" target="_blank" rel="noopener" style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #12201C">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #0B6B58">Packaging &amp; EPR · English / Lietuvių</span>
-<h3 style="margin: 0; font-size: 22px; line-height: 1.25">GPAIS Packaging Handbook</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #44544F">Step by step through Lithuania’s GPAIS: registration, the product list, the packaging journal, quarterly summaries and the annual report, with a tonnes calculator and Excel templates.</p>
-<span style="margin-top: auto; font-size: 15px; font-weight: 600; color: #0B6B58">Open the handbook →</span>
-</a>
-<a href="https://mantas123456.github.io/esg-workflows-handbook/cbam/cb1-scope-check/" target="_blank" rel="noopener" style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #12201C">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #0B6B58">CBAM</span>
-<h3 style="margin: 0; font-size: 22px; line-height: 1.25">CBAM workflows</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #44544F">From the 50-tonne scope check and authorisation to supplier data, embedded emissions, certificates and the annual declaration, with a free CBAM calculator.</p>
-<span style="margin-top: auto; font-size: 15px; font-weight: 600; color: #0B6B58">Open the CBAM guide →</span>
-</a>
-</div>
-</section>
+
 
 <section id="how" style="background: #E9EEEB">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px">
@@ -148,8 +135,53 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif}
 <div style="flex: 1 1 480px; min-width: 0">
 <p style="margin: 0 0 12px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #0B6B58; font-weight: 600">About</p>
 <h2 style="margin: 0 0 20px; font-size: 40px; line-height: 1.15">A measurement scientist behind your numbers</h2>
-<p style="margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: #2E3D39">ValantiData was founded by Mantas Valantinavičius, a measurement scientist and laboratory quality professional with over 14 years of experience in energy and environmental research.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #2E3D39">He has taken a laboratory through ISO/IEC 17025 accreditation and written measurement uncertainty budgets and SOPs for accredited methods. ValantiData brings the same discipline to compliance data: documented methods, checked calculations, and a clear audit trail.</p>
+<p style="margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: #2E3D39">I’m Mantas Valantinavičius, the founder of ValantiData. I’m a measurement scientist and laboratory quality professional with over 14 years of experience in energy and environmental research, at the Lithuanian Energy Institute and the University of Malta.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #2E3D39">I was part of a laboratory’s full ISO/IEC 17025 accreditation, from start to finish, and then helped maintain it. I wrote the measurement uncertainty budgets for its accredited methods and the SOPs for the equipment I worked with. I bring the same discipline to your compliance data: documented methods, checked calculations and a clear audit trail.</p>
+</div>
+</section>
+
+<section id="guides" style="max-width: 1200px; margin: 0 auto; padding: 8px 32px 88px">
+<h2 style="margin: 0 0 12px; font-size: 40px; line-height: 1.15">Free guides</h2>
+<p style="margin: 0 0 36px; font-size: 18px; line-height: 1.6; color: #44544F; max-width: 680px">Open handbooks written by ValantiData's founder. Every rule links to its official source and shows the date it was last checked.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+<a href="https://mantas123456.github.io/gpais-handbook/" target="_blank" rel="noopener" style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #12201C">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #0B6B58">Packaging &amp; EPR · English / Lietuvių</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">GPAIS Packaging Handbook</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #44544F">Step by step through Lithuania’s GPAIS: registration, the product list, the packaging journal, quarterly summaries and the annual report, with a tonnes calculator and Excel templates.</p>
+<span style="margin-top: auto; font-size: 15px; font-weight: 600; color: #0B6B58">Open the handbook →</span>
+</a>
+<a href="https://mantas123456.github.io/esg-workflows-handbook/cbam/cb1-scope-check/" target="_blank" rel="noopener" style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: #12201C">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 600; color: #0B6B58">CBAM</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">CBAM workflows</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #44544F">From the 50-tonne scope check and authorisation to supplier data, embedded emissions, certificates and the annual declaration, with a free CBAM calculator.</p>
+<span style="margin-top: auto; font-size: 15px; font-weight: 600; color: #0B6B58">Open the CBAM guide →</span>
+</a>
+</div>
+</section>
+
+<section id="faq" style="max-width: 1200px; margin: 0 auto; padding: 8px 32px 96px">
+<h2 style="margin: 0 0 32px; font-size: 40px; line-height: 1.15">Common questions</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 860px">
+<details style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 12px; padding: 20px 24px">
+<summary style="cursor: pointer; font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600; color: #12201C">Does CBAM apply to my company?</summary>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #2E3D39">It applies to EU importers of CBAM goods from outside the EU: iron and steel, aluminium, cement, fertilisers, hydrogen and electricity. If your imports of these goods stay at or below 50 tonnes net mass in a calendar year (all CN codes added together), you are exempt; the threshold does not cover hydrogen or electricity. Above it, you must be an authorised CBAM declarant. We can go through your import records with you.</p>
+</details>
+<details style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 12px; padding: 20px 24px">
+<summary style="cursor: pointer; font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600; color: #12201C">My supplier won’t share emissions data. What then?</summary>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #2E3D39">You can use the EU’s default values instead. They carry a mark-up that rises each year (for most goods 10% in 2026, 20% in 2027 and 30% from 2028), so actual data, verified by an accredited verifier, often lowers your cost. We help you ask suppliers for it in the format they need.</p>
+</details>
+<details style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 12px; padding: 20px 24px">
+<summary style="cursor: pointer; font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600; color: #12201C">What are the CBAM deadlines?</summary>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #2E3D39">CBAM certificates go on sale on 1 February 2027. From 2027 you must hold certificates for at least half of the emissions imported so far that year at the end of each quarter. The first annual declaration, for 2026 imports, and the surrender of certificates are due by 30 September 2027.</p>
+</details>
+<details style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 12px; padding: 20px 24px">
+<summary style="cursor: pointer; font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600; color: #12201C">What do I have to do in GPAIS each quarter?</summary>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #2E3D39">Keep your packaging journal up to date at least once a quarter, then form and approve the quarterly summary in GPAIS within 30 calendar days of the quarter’s end. After the year ends, the annual report is formed within 30 days and submitted to the Environmental Protection Agency within 50 days.</p>
+</details>
+<details style="background: #FFFFFF; border: 1px solid #DDE3E0; border-radius: 12px; padding: 20px 24px">
+<summary style="cursor: pointer; font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600; color: #12201C">Is this legal advice?</summary>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #2E3D39">No. We collect, check and prepare your data and reports; the legal responsibility stays with your company. For legal questions, we are happy to work alongside your lawyer or tax adviser. Our free guides link every rule to its official source.</p>
+</details>
 </div>
 </section>
 
