@@ -38,9 +38,9 @@ Rules:
 
 ## 3. Typography
 
-Google Fonts:
+Self-hosted (no Google Fonts, for GDPR): `fonts/fonts.css` with WOFF2 files from Fontsource, latin + latin-ext subsets (OFL licences in `fonts/`).
 ```html
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 ```
 
 - Headings (`h1`–`h3`), logo, step numbers: **Space Grotesk**
